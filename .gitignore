@@ -1,0 +1,69 @@
+# Backend (Spring Boot)
+backend/target/
+backend/.classpath
+backend/.project
+backend/.settings/
+backend/.sts4-cache/
+backend/.vscode/
+backend/.idea/
+backend/*.iml
+backend/*.iws
+backend/*.ipr
+backend/out/
+backend/node_modules/
+backend/dist/
+
+# Reglas específicas de Spring Boot (de backend/demo)
+backend/demo/HELP.md
+backend/demo/target/
+backend/demo/.mvn/wrapper/maven-wrapper.jar
+!backend/demo/**/src/main/**/target/
+!backend/demo/**/src/test/**/target/
+backend/demo/.apt_generated
+backend/demo/.classpath
+backend/demo/.factorypath
+backend/demo/.project
+backend/demo/.settings
+backend/demo/.springBeans
+backend/demo/.sts4-cache
+backend/demo/.idea
+backend/demo/*.iws
+backend/demo/*.iml
+backend/demo/*.ipr
+backend/demo/nbproject/private/
+backend/demo/nbbuild/
+backend/demo/dist/
+backend/demo/nbdist/
+backend/demo/.nb-gradle/
+backend/demo/build/
+!backend/demo/**/src/main/**/build/
+!backend/demo/**/src/test/**/build/
+backend/demo/.vscode/
+
+# Frontend (Angular)
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+frontend/.vscode/
+frontend/.idea/
+frontend/*.iml
+frontend/npm-debug.log
+frontend/yarn-error.log
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE (Reglas generales)
+.vscode/
+.idea/
+*.code-workspace
+
+# Logs
+logs/
+*.log
